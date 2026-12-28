@@ -1,99 +1,48 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style_recursos.css">
-    <script src="https://kit.fontawesome.com/aac15f2451.js" crossorigin="anonymous"></script>
-
-    <!--    tipos de letra añadidos -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Varela&display=swap" rel="stylesheet">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Varela&display=swap" rel="stylesheet">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins&display=swap"
-        rel="stylesheet">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins&display=swap"
-        rel="stylesheet">
-
-
-    <link rel="stylesheet" href="blog.html">
-    <link rel="stylesheet" href="contacto.html">
-    <link rel="stylesheet" href="/recursos/recursos.html">
-    <link rel="stylesheet" href="servicios.html">
-    <link rel="stylesheet" href="/agendacita.html">
-    <link rel="stylesheet" href="/index.html">
-
-    <title>Recursos</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recursos | UnirPuntos Psicólogos</title>
+  <meta name="description" content="Materiales y videos de UnirPuntos Psicólogos.">
+  <link rel="icon" href="../imagenes/Logo.png">
+  <link rel="stylesheet" href="../sitio.css">
+  <script src="../sitio.js" defer></script>
 </head>
 <body>
-    <div class="container"> <!-- Esto es un comentario en HTML -->
-        <header>
-            <a href="/index.html"><img class="logo" src="/imagenes/Logo.png" alt="Logo con link"></a>
-            <nav class="barraprincipal">
-                <ul>
-                    <li><a href="/index.html">Inicio</a></li>
-                    <li><a href="/recursos/recursos.html">Recursos</a></li>
-                    <li><a href="/blog/blog.html" target=blank>Blog</a></li>
-                    <li><a href="/agendacita.html" target="_blank">Agenda Cita</a></li>
-                    <li><a href="/servicios.html">Servicios</a></li>
-                    <li><a href="/contacto/contacto.html">Contacto</a></li>
-                </ul>
-            </nav>
-        </header>
+  <a class="saltar" href="#contenido">Ir al contenido</a>
+  <header class="ancho cab">
+    <a href="../index.html"><img src="../imagenes/Logo.png" alt="UnirPuntos Psicólogos, ir al inicio" width="104" height="104"></a>
+    <button class="abrir" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" aria-label="Principal">
+      <ul class="menu">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="../about_us/us.html">Acerca de Nosotros</a></li>
+          <li><a href="../recursos/recursos.html" aria-current="page">Recursos</a></li>
+          <li><a href="../blog/blog.html">Blog</a></li>
+          <li><a href="../agendacita.html">Agenda Cita</a></li>
+          <li><a href="../servicios.html">Servicios</a></li>
+          <li><a href="../contacto/contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
 
+  <main id="contenido">
+<section class="ancho entrada">
+      <h1>Recursos</h1>
+      <p>Si ya estás en proceso, recibes directamente los registros, audios y fichas de tu protocolo. Puedes ver cuáles son en <a href="../servicios.html#t-prot">Servicios</a>.</p>
+      <p>Para todo el mundo, los videos están en <a href="https://www.youtube.com/@UnirPuntosPsic%C3%B3logos" target="_blank" rel="noopener">nuestro canal de YouTube</a>.</p>
+    </section>
+  </main>
 
-        
-
-        <footer class="footer">
-
-
-
-            <div class="redes">
-                <a href="https://www.youtube.com/@UnirPuntosPsic%C3%B3logos" target="_blank"><i
-                        class="fa-brands fa-youtube"></i></a>
-
-                <div class="facebook">
-
-                    <a href="https://www.facebook.com/?locale=es_LA" target="_blank"><i
-                            class="fa-brands fa-facebook"></i></i>
-                </div>
-
-                </a>
-
-                <div class="instagram">
-
-                    <a href="https://www.instagram.com/unirpuntospsicologos/" target="_blank"><i
-                            class="fa-brands fa-instagram"></i></a>
-
-                </div>
-            </div>
-
-            <p> © 2024 UnirPuntos
-                Imprint / Data protection</p>
-
-
-
-        </footer>
-
+  <footer class="pie">
+    <div class="redes">
+      <a href="https://www.youtube.com/@UnirPuntosPsic%C3%B3logos" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="2" y="6" width="30" height="22" rx="6" fill="#d60000"/><path d="M14 12l8 5-8 5z" fill="#fff"/></svg></a>
+      <!-- Facebook: cuando tengas la dirección de tu página, agrega aquí su enlace. -->
+      <a href="https://www.instagram.com/unirpuntospsicologos/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 34 34" fill="none" stroke="#c8501a" stroke-width="3" aria-hidden="true"><rect x="4" y="4" width="26" height="26" rx="8"/><circle cx="17" cy="17" r="6"/><circle cx="24.5" cy="9.5" r=".8" fill="#c8501a"/></svg></a>
     </div>
-
-    
+    <p>© 2026 UnirPuntos Psicólogos</p>
+  </footer>
+  <a class="chat" href="https://wa.me/573126152774" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M5 27l1.7-5.6A11.5 11.5 0 1 1 11 25.4z" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><path d="M12 10.5c-1.6 1-.9 4.200 2 7s6 3.700 7 2.200l.3-1.600-2.800-1.500-1.200 1.200c-1.300-.5-2.500-1.700-3-3l1.200-1.200-1.500-2.800z" fill="#fff"/></svg></a>
 </body>
 </html>
